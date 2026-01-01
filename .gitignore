@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Training data
+*.csv
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SavedModel folder (if using .h5 instead)
+model_saved/
